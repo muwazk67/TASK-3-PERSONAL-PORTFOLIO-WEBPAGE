@@ -92,8 +92,10 @@ A Completion Certificate will be issued on the internship end date, subject to s
 
 👨‍💻 Developer Information
 
-Muwaz Shakir Khan
-
+Name: Muwaz Khan
+Role: Front-End Developer
+Internship: CODTECH
 Intern ID – B01FAAF2AC202E65
+
 
 
